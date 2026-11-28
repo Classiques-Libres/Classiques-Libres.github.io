@@ -1,0 +1,9 @@
+# Windows, Mac, Linux
+Thumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+.DS_Store
+*~
+
+# Editor directories and files
+.vscode/*
